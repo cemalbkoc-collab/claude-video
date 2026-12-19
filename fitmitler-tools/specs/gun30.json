@@ -1,0 +1,4 @@
+{"type":"story","stories":[
+{"n":1,"pose":"gun27/story2.jpg","tag":"SORU","q1":"KIŞIN SPOR","q2":"MOTİVASYONUN?","hint":"Mesajla cevap ver: yüksek/düşük 👇"},
+{"n":2,"pose":"gun13/story2.jpg","tag":"ANKET","q1":"BU HAFTA KAÇ GÜN","q2":"ANTRENMAN?","hint":"Mesajla cevap ver: 0-7 👇","size":120}
+]}
