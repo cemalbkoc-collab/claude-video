@@ -1,0 +1,4 @@
+{"type":"story","stories":[
+{"n":1,"pose":"gun05/story1.jpg","tag":"ANKET","q1":"PAZAR GÜNÜ","q2":"DİNLENİR MİSİN?","hint":"Mesajla cevap ver: evet/hayır 👇"},
+{"n":2,"pose":"gun01/story2.jpg","tag":"SORU","q1":"EN SEVDİĞİN","q2":"EGZERSİZ?","hint":"Mesajla cevap ver: hareketin adı 👇"}
+]}
