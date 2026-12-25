@@ -1,0 +1,7 @@
+{"type":"post","slides":[
+{"kind":"cover","pose":"G28-duvar-oturusu/1.jpg","tag":"TOPARLANMA","t1":"UYKU OLMADAN","t2":"FORM OLUR MU?","size":120,"sub":"Kaslar dinlenirken gelişir"},
+{"kind":"list","pose":"G28-duvar-oturusu/2.jpg","head":"1. İYİ UYKU İÇİN","items":["Her gün aynı saatte yat","Yatmadan önce ekranı bırak","Odayı serin ve karanlık tut"]},
+{"kind":"list","pose":"G28-duvar-oturusu/3.jpg","head":"2. UYKUYU BOZANLAR","items":["Akşam geç saatte kahve","Gece ağır ve geç yemek","Yatakta telefonda gezinmek"]},
+{"kind":"big","pose":"G25-tabak-duzeni/4.jpg","tag":"3. HEDEF","big":"7-9 SAAT","size":130,"text":"Yetişkinler için önerilen gece uykusu","pill":"Düzen, süre kadar önemli"},
+{"kind":"cta","pose":"G27-tuz/5.jpg","q":"SEN GECEDE KAÇ SAAT UYUYORSUN?","size":96}
+]}
