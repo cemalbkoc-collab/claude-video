@@ -1,0 +1,7 @@
+{"type":"post","slides":[
+{"kind":"cover","pose":"G28-duvar-oturusu/1.jpg","tag":"ANTRENMAN","t1":"ISINMADAN","t2":"BAŞLAMA!","size":132,"sub":"5 dakika, sakatlığa kalkan"},
+{"kind":"list","pose":"G28-duvar-oturusu/2.jpg","head":"1. NEDEN ISINMALI?","items":["Kaslara kan akışı artar","Eklemler harekete hazırlanır","Performans ve odak yükselir"]},
+{"kind":"list","pose":"G28-duvar-oturusu/3.jpg","head":"2. SIK YAPILAN HATALAR","items":["Hiç ısınmadan ağır kaldırmak","Soğuk kasla uzun germe","Isınmayı 1 dakikada geçmek"]},
+{"kind":"big","pose":"G25-tabak-duzeni/4.jpg","tag":"3. FORMÜL","big":"5-10 DK","size":130,"text":"Hafif kardiyo + dinamik hareketler","pill":"Kol çevirme, bacak salınımı"},
+{"kind":"cta","pose":"G27-tuz/5.jpg","q":"SEN ANTRENMANDAN ÖNCE ISINIYOR MUSUN?","size":92}
+]}

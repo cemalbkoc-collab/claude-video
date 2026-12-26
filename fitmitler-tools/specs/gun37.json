@@ -1,0 +1,4 @@
+{"type":"story","stories":[
+{"n":1,"pose":"gun13/story2.jpg","tag":"SORU","q1":"EN SEVDİĞİN","q2":"ATIŞTIRMALIK?","size":100,"hint":"Mesajla cevap ver: sağlıklı favorin ne 👇"},
+{"n":2,"pose":"gun01/story2.jpg","tag":"ANKET","q1":"SPORDA SENİ","q2":"NE MOTİVE EDER?","size":100,"hint":"Mesajla cevap ver: müzik mi, hedef mi? 👇"}
+]}
