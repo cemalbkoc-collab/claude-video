@@ -1,0 +1,7 @@
+{"type":"post","slides":[
+{"kind":"cover","pose":"G28-duvar-oturusu/1.jpg","tag":"TOPARLANMA","t1":"ERTESİ GÜN","t2":"KAS AĞRISI","size":124,"sub":"Normal mi, ne yapmalı?"},
+{"kind":"list","pose":"G28-duvar-oturusu/2.jpg","head":"1. NEDEN OLUR?","items":["Yeni ya da zorlayıcı hareket","Kaslarda küçük zorlanmalar","Genelde 24-72 saatte geçer"]},
+{"kind":"list","pose":"G28-duvar-oturusu/3.jpg","head":"2. YAPMA","items":["Ağrıyla aynı kası zorlama","Tamamen hareketsiz kalma","Keskin ağrıyı görmezden gelme"]},
+{"kind":"big","pose":"G25-tabak-duzeni/4.jpg","tag":"3. ÇÖZÜM","big":"HAFİF HAREKET","size":96,"text":"Yürüyüş, hafif esneme, iyi uyku","pill":"Su iç, dengeli beslen"},
+{"kind":"cta","pose":"G27-tuz/5.jpg","q":"SENDE EN ÇOK HANGİ KAS AĞRIR?","size":96}
+]}
