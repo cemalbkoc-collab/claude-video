@@ -1,0 +1,4 @@
+{"type":"story","stories":[
+{"n":1,"pose":"gun13/story2.jpg","tag":"SORU","q1":"EN SEVDİĞİN","q2":"SAĞLIKLI YEMEK?","size":100,"hint":"Mesajla cevap ver: hangisi? 👇"},
+{"n":2,"pose":"gun27/story2.jpg","tag":"ANKET","q1":"SPORDAN SONRA","q2":"NE YERSİN?","size":100,"hint":"Mesajla cevap ver: ne yersin? 👇"}
+]}
