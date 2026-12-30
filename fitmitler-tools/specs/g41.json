@@ -1,0 +1,7 @@
+{"type":"post","slides":[
+{"kind":"cover","pose":"G28-duvar-oturusu/1.jpg","tag":"ANTRENMAN SONU","t1":"SOĞUMAYI","t2":"ATLAMA!","size":124,"sub":"Bitirmeden önce 5 dakika ayır"},
+{"kind":"list","pose":"G28-duvar-oturusu/2.jpg","head":"1. NASIL YAPILIR?","items":["3 dk yavaş yürüyüş","Nefesini sakinleştir","Çalışan kasları esnet"]},
+{"kind":"list","pose":"G28-duvar-oturusu/3.jpg","head":"2. YAPMA","items":["Aniden durup oturma","Esnemede sekme","Ağrıya rağmen zorlama"]},
+{"kind":"big","pose":"G25-tabak-duzeni/4.jpg","tag":"3. KURAL","big":"20-30 SN","size":120,"text":"Her esnemede rahat nefesle bekle","pill":"Nabzın yavaşça düşsün"},
+{"kind":"cta","pose":"G27-tuz/5.jpg","q":"SOĞUMA YAPIYOR MUSUN?","size":100}
+]}

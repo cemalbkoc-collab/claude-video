@@ -1,0 +1,4 @@
+{"type":"story","stories":[
+{"n":1,"pose":"gun28/story1.jpg","tag":"SORU","q1":"BUGÜN KAÇ","q2":"ADIM ATTIN?","size":100,"hint":"Mesajla cevap ver: kaç adım? 👇"},
+{"n":2,"pose":"gun13/story2.jpg","tag":"ANKET","q1":"EN UZUN SPOR","q2":"SERİN KAÇ GÜN?","size":100,"hint":"Mesajla cevap ver: kaç gün? 👇"}
+]}
