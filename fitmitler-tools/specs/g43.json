@@ -1,0 +1,7 @@
+{"type":"post","slides":[
+{"kind":"cover","pose":"G28-duvar-oturusu/1.jpg","tag":"EVDE KARDİYO","t1":"JUMPING","t2":"JACK","size":124,"sub":"Ekipmansız, her yerde yapılır"},
+{"kind":"list","pose":"G28-duvar-oturusu/2.jpg","head":"1. NASIL YAPILIR?","items":["Ayaklar bitişik, kollar yanda","Zıplayıp bacakları aç","Kolları baş üstünde birleştir"]},
+{"kind":"list","pose":"G28-duvar-oturusu/3.jpg","head":"2. YAPMA","items":["Topuklarla sert inme","Dizleri içe kaçırma","Nefesini tutma"]},
+{"kind":"big","pose":"G25-tabak-duzeni/4.jpg","tag":"3. BAŞLANGIÇ","big":"3x30 SN","size":120,"text":"Setler arası 30 saniye dinlen","pill":"Zor gelirse adım adım yap"},
+{"kind":"cta","pose":"G27-tuz/5.jpg","q":"KAÇ SANİYE DAYANIRSIN?","size":100}
+]}
